@@ -1,0 +1,1 @@
+streamlit==0.84.0\ntensorflow==2.10.0\npillow==9.3.0\nopencv-python==4.6.0.66
